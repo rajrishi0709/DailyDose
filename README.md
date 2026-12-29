@@ -1,17 +1,19 @@
-# dailydose
+# DailyDose
 
-A new Flutter project.
+DailyDose is a Flutter general knowledge quiz app.
 
-## Getting Started
+## Run from Android Studio
 
-This project is a starting point for a Flutter application.
+1. Open this project folder in Android Studio and wait for Flutter dependencies to resolve.
+2. Start an Android emulator from Device Manager, or connect an Android device with USB debugging enabled.
+3. Select the **DailyDose Android** run configuration and your device in the toolbar.
+4. Click **Run**.
 
-A few resources to get you started if this is your first Flutter project:
+Android Studio uses `lib/main.dart` as the app entry point. On a new Mac, install Flutter and the Android SDK, then open the project and let Android Studio configure its local SDK paths.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Run from a terminal
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run -t lib/main.dart
+```
